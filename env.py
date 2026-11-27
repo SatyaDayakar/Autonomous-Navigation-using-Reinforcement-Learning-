@@ -151,7 +151,7 @@ R_GOAL        = +100.0   # reaches destination
 class ObstacleDetector:
     """Wraps your already-trained camera detector (Ultralytics YOLO .pt weights)."""
 
-    def __init__(self, weights, conf=0.35, imgsz=320):
+    def __init__(self, weights, conf=0.35, imgsz=640):
         from ultralytics import YOLO
         self.model = YOLO(weights)
         self.conf, self.imgsz = conf, imgsz

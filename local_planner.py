@@ -17,7 +17,7 @@ from env import AirSimNavEnv, ObstacleDetector, MAX_STEPS
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--stage", choices=["v1", "v2", "all"], default="all")
-ap.add_argument("--detector", default="models/detector.pt", help="your existing object-detector weights")
+ap.add_argument("--detector", default="models/det.pt", help="your existing object-detector weights")
 ap.add_argument("--v1_episodes", type=int, default=1500)
 ap.add_argument("--v2_episodes", type=int, default=3000)
 a = ap.parse_args()

@@ -127,7 +127,7 @@ if __name__ == "__main__":
     p.add_argument("--global_model", default="models/global_dqn")
     p.add_argument("--v1", default="models/local_ppo_v1")
     p.add_argument("--v2", default="models/local_ppo_v2")
-    p.add_argument("--detector", default="models/detector.pt")
+    p.add_argument("--detector", default="models/det.pt")
     p.add_argument("--scenario", default="both", choices=["static", "dynamic", "mixed", "both"])
     p.add_argument("--runs", type=int, default=50)
     p.add_argument("--start", default="A")
