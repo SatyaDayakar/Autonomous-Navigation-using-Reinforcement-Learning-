@@ -1,0 +1,10 @@
+numpy>=1.24
+gymnasium>=0.29
+torch>=2.0
+stable-baselines3>=2.3
+ultralytics>=8.2     # loads your existing YOLO object-detector weights
+opencv-python>=4.8
+# AirSim client. If `pip install airsim` fails:
+#   pip install msgpack-rpc-python
+#   pip install airsim --no-build-isolation
+airsim
